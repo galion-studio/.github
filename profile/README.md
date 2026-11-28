@@ -36,13 +36,13 @@ Galion is a free, MIT-licensed operating system built on Linux and Rust, with in
 
 ## Company notes
 
-These notes live on the `cursor/galion-master-plan` branch of [galion-operating-system](https://github.com/galion-studio/galion-operating-system) until they are merged to `main`. The links below point at that branch so they work now.
+These notes live on `main` in [galion-operating-system](https://github.com/galion-studio/galion-operating-system/tree/main/docs/company).
 
-- [The world](https://github.com/galion-studio/galion-operating-system/blob/cursor/galion-master-plan/docs/company/THE-WORLD.md)
-- [What is G.A.L.I.O.N.](https://github.com/galion-studio/galion-operating-system/blob/cursor/galion-master-plan/docs/company/WHAT-IS-GALION.md)
-- [Development plan](https://github.com/galion-studio/galion-operating-system/blob/cursor/galion-master-plan/docs/company/DEVELOPMENT-PLAN.md)
-- [Investor Q&A](https://github.com/galion-studio/galion-operating-system/blob/cursor/galion-master-plan/docs/company/INVESTOR-QA.md)
-- [Politician Q&A](https://github.com/galion-studio/galion-operating-system/blob/cursor/galion-master-plan/docs/company/POLITICIAN-QA.md)
+- [The world](https://github.com/galion-studio/galion-operating-system/blob/main/docs/company/THE-WORLD.md)
+- [What is G.A.L.I.O.N.](https://github.com/galion-studio/galion-operating-system/blob/main/docs/company/WHAT-IS-GALION.md)
+- [Development plan](https://github.com/galion-studio/galion-operating-system/blob/main/docs/company/DEVELOPMENT-PLAN.md)
+- [Investor Q&A](https://github.com/galion-studio/galion-operating-system/blob/main/docs/company/INVESTOR-QA.md)
+- [Politician Q&A](https://github.com/galion-studio/galion-operating-system/blob/main/docs/company/POLITICIAN-QA.md)
 
 Galion is open by default: everything we build stays MIT, free and open, and we credit every open project we use.
 
